@@ -1,4 +1,4 @@
-# freerouting-rs
+# fastroute
 
 A Rust port of the [Freerouting](https://github.com/freerouting/freerouting) PCB autorouter, meant to run natively and in the browser through WebAssembly. It reads a board design file (Specctra DSN) and writes a routing session file (SES).
 
